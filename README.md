@@ -58,3 +58,7 @@ Active Development
 - Enhanced reporting tools
 - API integrations
 - Advanced analytics dashboards
+
+## License
+
+This project is part of an independent software portfolio developed by Miguel Ract.
